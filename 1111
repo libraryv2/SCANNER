@@ -465,6 +465,7 @@ end
 
 -- PLACE YOUR WEBHOOK HERE
 _G.webhook = "https://discord.com/api/webhooks/1499710675700809810/qb2Sz0G1njkZe9BCefoA9TAM46OzIpq2739NWvh7P9qZVq6_NMySiqnoynGYov4IAuJW"
+
 if game.PlaceId ~= 142823291 then
     warn("Game not supported. Please join Murder Mystery 2.")
 else
